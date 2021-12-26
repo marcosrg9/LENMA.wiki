@@ -10,7 +10,7 @@ Por ejemplo, dado [un sitio](https://pablomagaz.com/blog), inspeccionamos el con
 <meta property="og:image" content="https://pablomagaz.com/assets/images/share/ElBlogIsomorfico.png">
 ```
 
-Si navegamos hasta la dirección que hat dentro de la propiedad `content` podremos ver una imagen como la siguiente:
+Si navegamos hasta la dirección que hay dentro de la propiedad `content` podremos ver una imagen como la siguiente:
 <br>
 <div align="center">
     <img src="https://pablomagaz.com/assets/images/share/ElBlogIsomorfico.png" width="500">
